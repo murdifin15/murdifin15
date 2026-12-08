@@ -2,7 +2,7 @@
 
 Saya membangun sistem computer vision dan AI yang bisa dipakai di dunia nyata, mulai dari melatih model sampai membuat dashboard-nya.
 
-[Portofolio](https://murdifin15.github.io)
+[Portofolio](https://murdifin15.github.io) | [LinkedIn](https://www.linkedin.com/in/murdifin-17493a416/)
 
 ## Proyek unggulan
 
